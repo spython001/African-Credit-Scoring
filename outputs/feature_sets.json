@@ -1,0 +1,13 @@
+{
+  "production": [
+    "log_amount_lcu",
+    "duration",
+    "is_new",
+    "lender_share",
+    "lender_id",
+    "loan_type",
+    "hist_n_prior",
+    "hist_days_since_last",
+    "hist_log_amount_vs_prior"
+  ]
+}
